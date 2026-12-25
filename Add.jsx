@@ -11,7 +11,7 @@ export default function Add({index, activecard , setactiveCard ,  count ,  setCo
                             border-red-500 border-2 rounded-2xl cursor-pointer
                             hover:text-red-500' 
                             onClick ={ ()=>setactiveCard(prev=>[...prev,index]) } > 
-                     <img src='./assets\images\icon-add-to-cart.svg' alt='add to card'></img> Add to Cart </button>
+                     <img src='./assets/images/icon-add-to-cart.svg' alt='add to card'></img> Add to Cart </button>
                  ) : (
                
                 <div className='w-65 md:w-55 lg:w-45 bg-red-500 text-white p-0
