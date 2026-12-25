@@ -80,7 +80,7 @@ function showcart(){
             {data.map((item, index) => (
 
   count[index] > 0 && (
-    <div key={index} className='flex gap-2 bg-amber-100 mb-2'>
+    <div key={index} className='flex gap-2 bg-amber-100 mb-2 w-full'>
 
       <div className='flex items-center justify-between w-full'>     
          <img src={item.image.mobile} alt="Waffle" className='rounded-4xl w-20'/>
