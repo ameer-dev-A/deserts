@@ -82,7 +82,8 @@ function showcart(){
   count[index] > 0 && (
     <div key={index} className='flex gap-2 bg-amber-100 mb-2 w-full'>
 
-      <div className='flex items-center justify-center md:justify-between w-full'>     
+      <div className='flex items-center justify-center md:justify-between w-full'>  
+          <div>
          <img src={item.image.mobile} alt="Waffle" className='rounded-4xl w-20'/>
      
         <div className='mb-1'>
@@ -92,7 +93,7 @@ function showcart(){
          <p className='text-gray-500 text-sm ml-4'>Price:${item.price}</p>
          </div>
       </div> 
-
+</div>
       <div ><p className='text-gray-500 text-sm ml-2 md:ml-4'>Total:${ item.price * count[index]}</p> </div>
  <hr/>
      </div>
