@@ -80,23 +80,38 @@ function showcart(){
             {data.map((item, index) => (
 
   count[index] > 0 && (
-    <div key={index} className='flex gap-2 bg-amber-100 mb-2 w-full'>
+  <div
+  key={index}
+  className="flex items-center justify-between gap-2 bg-amber-100 mb-2 w-full p-2"
+>
+  {/* Product information */}
+  <div className="flex items-center gap-3">
+    <img
+      src={item.image.mobile}
+      alt="Waffle"
+      className="rounded-2xl w-20"
+    />
 
-      <div className='flex items-center justify-center md:justify-between w-80'>  
-          <div>
-         <img src={item.image.mobile} alt="Waffle" className='rounded-4xl w-20'/>
-     
-        <div className='mb-1'>
-         <h2 className='text-left text-sm'>{item.name}</h2>
-         <div className='flex'>
-         <p className='text-red-500 text-sm'>{count[index]}x</p>
-         <p className='text-gray-500 text-sm ml-4'>Price:${item.price}</p>
-         </div>
-      </div> 
+    <div>
+      <h2 className="text-left text-sm">{item.name}</h2>
+
+      <div className="flex">
+        <p className="text-red-500 text-sm">{count[index]}x</p>
+        <p className="text-gray-500 text-sm ml-4">
+          Price: ${item.price}
+        </p>
+      </div>
+    </div>
+  </div>
+
+  {/* Total price */}
+  <div>
+    <p className="text-gray-500 text-sm whitespace-nowrap">
+      Total: ${item.price * count[index]}
+    </p>
+  </div>
+      <hr/>
 </div>
-      <div ><p className='text-gray-500 text-sm ml-2 md:ml-4'>Total:${ item.price * count[index]}</p> </div>
- <hr/>
-     </div>
       
     </div>
    
